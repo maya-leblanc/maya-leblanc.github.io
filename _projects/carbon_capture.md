@@ -124,8 +124,8 @@ Covering a third to two-thirds of national farmland isn't realistic, but the ana
 
 To test commercial viability I built a company-level plan around designing, installing, and servicing these greenhouses for farmers, funded through government incentives and carbon-emitter contributions:
 
-- **Cost structure**: ~$830K/year in staffing (service technicians across every province, sales, government lobbying, project management, accounting), for total operating costs of roughly **$970K–$1M/year**.
-- **Pricing model**: installations quoted at contractor cost plus 10% overhead and 10% profit (e.g. $3/ft² → $3.60/ft²); servicing at about **$5,000/month per greenhouse**.
+- **Cost structure**: about CAD 830K/year in staffing (service technicians across every province, sales, government lobbying, project management, accounting), for total operating costs of roughly **CAD 970K–1M year**.
+- **Pricing model**: installations quoted at contractor cost plus 10% overhead and 10% profit (e.g. CAD 3.00/ft² → CAD 3.60/ft²); servicing at about **CAD 5,000/month per greenhouse**.
 - **Runway**: the model implies a **3+ year path to break-even** as service contracts ramp, and positions the product against geologic carbon sequestration as a leak-free, food-producing alternative.
 
 ## Limitations &amp; future work
