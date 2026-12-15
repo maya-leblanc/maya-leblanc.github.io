@@ -3,8 +3,8 @@ layout: page
 title: Household Fabric Aerosol Filtration & Improved COVID-19 Mask Design
 description: Designed and built a dual-sensor aerosol test rig, screened 30 household fabrics, and developed a 3-layer mask stack reaching 99.4% filtration efficiency, approaching N-95 performance. BASEF 2021.
 img: assets/img/projects/grade8.png
-importance: 5
-category: research
+importance: 4
+category: earlier projects
 related_publications: false
 ---
 
