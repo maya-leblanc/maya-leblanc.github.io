@@ -4,7 +4,7 @@ title: A Novel Gene Signature & Diagnostic Tool for Lupus (SLE)
 description: Published bioinformatics research analyzing 54,675 gene probes across three immune cell types to identify a novel 5-gene expression signature for systemic lupus erythematosus, and diagnostic criteria for a potential single blood-test tool. International Journal of High School Research, 2025.
 img: assets/img/projects/isef.png
 importance: 1
-category: research
+category: earlier projects
 related_publications: false
 ---
 
