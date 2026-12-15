@@ -3,7 +3,7 @@ layout: page
 title: Adaptive Robotic End Effector for Q-Arm Warehouse Automation
 description: A team-designed sub-100-gram 3D-printed gripper and a modular Python control stack that let a single-motor Q-arm scan, pick, and pack objects of varying shape — McMaster ENGINEER 1P13 cornerstone design project, Dec 2025.
 img: assets/img/projects/robotic.png
-importance: 4
+importance: 5
 category: robotics
 related_publications: false
 ---
