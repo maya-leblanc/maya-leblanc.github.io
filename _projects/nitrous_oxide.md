@@ -3,8 +3,8 @@ layout: page
 title: Nitrous Oxide Reduction in an Industrial Wet Scrubber Using NosZ Reductase
 description: Engineered and simulated an industrial wet scrubber that uses the NosZ enzyme from P. denitrificans to convert nitrous oxide, a greenhouse gas 300× more potent than CO₂, into inert N₂ and water. Silver at BASEF 2023, Silver Merit at CWSF 2023, Ingenious+ 2025.
 img: assets/img/projects/nitrous.png
-importance: 2
-category: research
+importance: 3
+category: earlier projects
 related_publications: false
 ---
 
