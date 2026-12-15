@@ -1,46 +1,63 @@
 ---
 layout: page
-title: Power Grasp Detection for Arbitrary 3D Objects
-description: An in-progress robotics algorithm for identifying viable power-grasp regions on arbitrary 3D objects. Referred and guided by Dr. Gary Bone (McMaster Robotics and Manufacturing Automation Lab). MATLAB, computational geometry. Active development.
+title: Autonomous Fruit-Picking Robot — Perception and Grasp Planning
+description: Sole developer of an autonomous fruit-picking robot, a rover with an arm, depth camera and gripper that finds fruit, plans a grasp and picks it. Supervised by Dr. Gary Bone, McMaster Robotics and Manufacturing Automation Lab. ROS 2, Gazebo, MATLAB. In progress; paper in preparation.
 img: assets/img/projects/grasp_plan.png
 importance: 1
 category: robotics
 related_publications: false
 ---
-
-An ongoing algorithm-development project in robotic manipulation: teaching a system to look at an arbitrary 3D object and work out *where* a robotic hand could grip it for a stable power grasp. The work was referred and is guided by **Dr. Gary Bone** (McMaster Mechanical Engineering, Robotics, Manipulation &amp; Autonomy Lab), and is under active development.
-
+ 
+An autonomous robot for selective fruit harvesting: a four-wheel rover carrying a multi-joint arm, a gripper-mounted depth camera and a collection basket. It drives along a crop row, finds each fruit, works out where and how to grip it, and picks it. I am the sole developer of the project, supervised by **Dr. Gary Bone** in McMaster's Robotics and Manufacturing Automation Laboratory.
+ 
 <div style="border-left: 4px solid var(--global-theme-color); padding: 0.5rem 1rem; margin: 1.25rem 0;">
-<strong>Work in progress.</strong> This project is actively evolving. The page below describes the problem and general direction — the specific method and results are still being developed and are intentionally kept high-level for now.
+<strong>In progress.</strong> A paper is in preparation, so this page describes the project at a high level. Methods and results will be added after publication.
 </div>
-
+ 
 <div class="row justify-content-sm-center">
     <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/projects/grasp_plan.png" title="Grasp detection algorithm" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/projects/grasp_plan.png" title="Grasp planning on a 3D fruit model" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
-    Identifying viable power-grasp regions on a 3D object through geometric analysis.
+    Identifying graspable regions on a 3D fruit model.
 </div>
-
+ 
 ## The problem
-
-For a robot to reliably pick up an object it has never encountered, it first has to solve a deceptively hard question: *where should it grip?* The answer depends entirely on the object's three-dimensional shape. A **power grasp** — where the hand wraps its palm and fingers fully around an object for maximum security and load capacity — needs geometry that the hand can actually envelop and hold without slipping. Finding those regions automatically, for arbitrary and irregular shapes, is a genuinely open challenge in robotic grasp planning, and it sits upstream of nearly every real-world manipulation task.
-
-## Approach
-
-The project works from an object's 3D mesh and applies **computational-geometry** techniques in **MATLAB** to reason about its shape and surface it into candidate regions where a stable power grasp is geometrically feasible. The emphasis is on handling arbitrary geometry rather than a fixed catalog of known shapes.
-
-Because this is active, exploratory research, I'm keeping the specific method and its results under wraps while the work matures.
-
-## Status &amp; next steps
-
-The algorithm is in active development — I'm refining the core approach and validating its behavior across a range of object geometries. As the method stabilizes and results are confirmed, I'll expand this page with the technical detail and outcomes.
-
-## Context
-
-Referred and mentored by **Dr. Gary Bone**, whose Robotics and Manufacturing Automation Lab at McMaster works on robotic grasping and autonomous manipulation — situating the project within active academic research in the field.
-
+ 
+Fruit harvesting still depends heavily on hand labour, and selective picking remains one of the hardest tasks to automate. A harvesting robot has to grip fruit it has never seen before, from a single camera view that shows only part of the fruit, without bruising it. Each crop also differs in size, shape and softness, so a method tuned for one fruit rarely transfers to another.
+ 
+## What the robot does
+ 
+1. **Perceives** the fruit with a depth camera on the gripper and estimates its size and 3D shape.
+2. **Plans** a grasp: where to grip the fruit, from which direction, and what gripper opening it needs.
+3. **Executes** the pick with the arm and places the fruit in the basket.
+ 
+The work covers five fruits: apple, pear, peach, orange and strawberry. Everything is developed and tested in simulation first, then carried over to a physical robot.
+ 
+## My role
+ 
+As sole developer, I own every part of the project, with guidance from Dr. Bone at regular meetings:
+ 
+- the grasp-planning algorithm;
+- the perception pipeline that turns depth-camera data into a fruit model the planner can use;
+- the robot model, simulated environments and test campaigns;
+- the mechanical design of the grippers and robot parts in SolidWorks.
+ 
+## Skills and tools
+ 
+- **Robotics software:** ROS 2 (Jazzy), Gazebo Harmonic, MoveIt 2, URDF/Xacro, RViz
+- **Perception:** depth-camera simulation, point-cloud processing (Open3D), segmentation, geometric fitting, 3D surface reconstruction
+- **Planning and analysis:** MATLAB, computational geometry, grasp planning, Python (NumPy, SciPy), statistical testing of results
+- **Mechanical design:** SolidWorks, gripper design and material selection
+- **Engineering practice:** experiment design, systematic debugging and validation, technical reporting
+ 
+## Status
+ 
+- **Done:** grasp planning and perception developed and validated in simulation.
+- **Next:** a full rover-and-arm simulation with pick-and-place, followed by a physical build.
+ 
 ---
-
-**Engineering skills:** algorithm design · computational geometry · 3D mesh processing · MATLAB · robotic grasp planning.
+ 
+**Context:** McMaster University · Robotics and Manufacturing Automation Laboratory · supervised by Dr. Gary Bone · Aug 2025 – present.
+ 
