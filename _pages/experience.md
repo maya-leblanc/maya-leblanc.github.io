@@ -5,7 +5,7 @@ permalink: /experience/
 nav: true
 nav_order: 4
 ---
-
+ 
 <div class="post">
   <header class="post-header">
     <h1 class="post-title">experience</h1>
@@ -24,8 +24,17 @@ nav_order: 4
   <div style="color:var(--global-theme-color);font-size:0.95rem;">{{ p.org }}</div>
   {% if p.people %}<div style="color:gray;font-size:0.85rem;font-style:italic;">{{ p.people }}</div>{% endif %}
   <p style="margin-top:0.5rem;">{{ p.desc }}</p>
+  {% if p.details %}
+    {% for group in p.details %}
+    <div style="margin-top:0.75rem;font-weight:600;font-size:0.95rem;">{{ group.heading }}</div>
+    <ul style="margin-top:0.25rem;">
+      {% for item in group.items %}<li>{{ item }}</li>{% endfor %}
+    </ul>
+    {% endfor %}
+  {% endif %}
 </div>
 {% endfor %}
 {% endfor %}
   </article>
 </div>
+ 
