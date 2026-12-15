@@ -3,7 +3,7 @@ layout: page
 title: 2-DOF Pan-Tilt Camera System — Mars Rover
 description: Solo design of a servo-actuated pan-tilt camera mount for McMaster's Mars Rover (URC 2026) — a custom 1:2 spur gear train for 360° pan and a 608 bearing that fixes the previous mount's gear failure. SolidWorks, PLA FDM. In active development.
 img: assets/img/projects/2dofcam.png
-importance: 1
+importance: 3
 category: robotics
 related_publications: false
 ---
