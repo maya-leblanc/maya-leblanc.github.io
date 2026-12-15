@@ -18,9 +18,7 @@ latest_posts:
   enabled: false
 ---
 
-Hi! I am Maya, an undergraduate Materials Engineering student at McMaster University. My core interest lies in mechanical and materials engineering for the aerospace and defense robotics sector. 
-
-I'm currently an undergraduate robotics researcher with Dr. Gary Bone (McMaster Mechanical Engineering, Robotics & Manufacturing Automation Lab), developing a novel grasp-planning algorithm for agricultural robotics and validating it on realistic depth-sensor data through a custom ROS 2/Gazebo perception-to-planning pipeline. I also lead the communications subteam on McMaster's Mars Rover Team, owning the design, build, and field deployment of the rover's communications hardware end to end, the ground basestation, antenna, and pan-tilt camera assembly.
+I'm a Materials Engineering student at McMaster University building robot hardware for mobile and field robotics. In Dr. Gary Bone's Robotics & Manufacturing Automation Lab, I'm developing a mobile manipulator (base, arm and gripper) and a grasp-planning method for robotic fruit harvesting, tested in a ROS 2/Gazebo pipeline. On the McMaster Mars Rover Team, I lead the chassis and communications subteams, from design and FEA to build and field deployment.
 
 I'm driven by the challenge of building systems that observe, support, and endure - the sensing, structural, and platform side of engineering, meant to protect and enable rather than to cause harm. If you're interested in collaborating or connecting, please feel free to reach out!
 
