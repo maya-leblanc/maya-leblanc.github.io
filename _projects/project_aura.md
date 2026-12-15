@@ -3,8 +3,8 @@ layout: page
 title: Project AURA — EEG-Controlled Robotic Prosthetic Hand
 description: A full-stack, non-invasive brain-computer interface: a four-finger robotic prosthetic that translates trained mental commands into servo-driven finger motion, with fingertip haptic feedback and onboard environmental monitoring. May–June 2025.
 img: assets/img/projects/Picture1.jpg
-importance: 3
-category: research
+importance: 6
+category: earlier projects
 related_publications: false
 ---
 
