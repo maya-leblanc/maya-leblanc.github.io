@@ -4,18 +4,50 @@
   dates: Sep 2026 – Present
   desc: >-
     Lead a 7-member subteam designing the rover's rocker-bogie chassis and communications
-    hardware (basestation, antenna masts, actuated and body cameras) for URC 2028. Set
-    requirements, review all CAD, drawings, BOMs and SOPs, run design reviews, manage a
-    ~$1,200 budget, and recruit and train members.
-
+    hardware (basestation, antenna masts, actuated and body cameras) for URC 2028.
+  details:
+    - heading: Technical leadership
+      items:
+        - Act as principal engineer and final decision-maker for the chassis and communications subteam
+        - Set requirements and turn them into tasks for each member
+        - Review every design, and approve it or send it back for changes
+        - Take the subsystem through formal design reviews with senior members and directors
+        - Make trade-off calls such as mass vs. stiffness, printed vs. machined, and cost vs. lead time
+    - heading: Design and analysis
+      items:
+        - "Rocker-bogie chassis with a differential bar: aluminum tube frame with acrylic plates, a 15 kg mass budget (chassis and communications), a 1.2 m cube envelope, and every other subteam's hardware to carry"
+        - Review static, modal and harmonic FEA and hand calculations for the antenna mast's vibration study, and teach members how to interpret the results and choose design fixes
+        - Derived orthotropic carbon-fibre tube properties from supplier data (fibre weight fraction to volume fraction, rule of mixtures) for the mast FEA
+        - Selected the carbon-fibre tube supplier based on construction, layup data and fit
+        - Weigh printed-part materials (PLA, PETG, PA-CF) on heat resistance, creep and stiffness
+        - Plan validation tests such as tensile and tap tests
+        - Manage the rover's large SolidWorks assemblies
+    - heading: Engineering process
+      items:
+        - "Configuration management: SolidWorks PDM and file-naming standards"
+        - Review every bill of materials, engineering drawing and standard operating procedure before sign-off
+        - Sole purchaser for the subteam, managing a budget of about CAD 1,200
+        - Write and maintain technical documentation
+        - Coordinate interfaces with the electrical, software and other mechanical subteams
+    - heading: People
+      items:
+        - Recruited, interviewed and onboarded 3 new members
+        - Train members in CAD, FEA and drawing practice
+        - Run all subteam meetings and schedules
+ 
 - section: university
   title: Communications Systems Member
   org: McMaster Mars Rover Team
   dates: Sep 2025 – Aug 2026
   desc: >-
-    The subteam's only member for most of the year. Designed the pan-tilt camera mount and
-    dual-GPS antenna mast, both passing design review, and machined parts for the rover arm.
-
+    The communications subteam's only member for most of the year.
+  details:
+    - heading: What I did
+      items:
+        - Designed the pan-tilt camera mount and the dual-GPS antenna mast alone, both passing design review
+        - Ran modal FEA and a bolted-joint check on the mast
+        - Machined parts for the rover arm
+ 
 - section: university
   title: Undergraduate Robotics Researcher
   org: Robotics and Manufacturing Automation Laboratory, McMaster University
@@ -24,7 +56,7 @@
   desc: >-
     Sole developer of an autonomous fruit-picking robot: perception, grasp planning and
     robot simulation in ROS 2 and Gazebo, with a physical build to follow. Paper in preparation.
-
+ 
 - section: university
   title: Undergraduate Researcher
   org: Aletheia and McMaster Health Sciences Lupus Clinic
@@ -34,31 +66,32 @@
     Founded a computational immunogenetics initiative combining gene-expression analysis and
     machine learning to develop diagnostic biomarkers for autoimmune disease, in collaboration
     with doctors at McMaster, the University of Toronto and McGill.
-
+ 
 - section: university
   title: QSYS Fellow
   org: Institute for Quantum Computing, University of Waterloo
   dates: Jul 2025 – Aug 2025
   desc: >-
     Fellow in the Quantum School for Young Students (QSYS) program in Waterloo, Ontario (hybrid).
-
+ 
 - section: earlier
   title: Team Member — Design & Build
   org: FIRST Robotics Team 1360
   dates: Sep 2024 – Dec 2024
   desc: >-
     Designed and built competition robot parts, using 3D printing and the lathe.
-
+ 
 - section: earlier
   title: Space Camp Family Program — Wings Graduate
   org: U.S. Space & Rocket Center
   dates: Jul 2019 – Sep 2019
   desc: >-
     Completed the Space Camp Family Program and earned Wings in Huntsville, Alabama.
-
+ 
 - section: earlier
   title: Team Member — Design & Build, Project Lead
   org: FIRST Robotics Canada, Team 3436
   dates: Sep 2018 – Apr 2019
   desc: >-
     Design-and-build member and project lead; produced 3D-printed robot parts.
+ 
