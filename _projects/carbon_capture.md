@@ -3,8 +3,8 @@ layout: page
 title: Carbon Capture via Catalyzed Photosynthesis to Promote Crop Growth
 description: Designed and built airtight greenhouse enclosures to test catalyzed photosynthesis, achieving 4.3× higher CO₂ uptake and 35.2 mg/plant/day of incremental capture, then modeled national-scale climate impact and full business feasibility. BASEF & CWSF 2022; published in the Canadian Science Fair Journal.
 img: assets/img/projects/carbon.png
-importance: 4
-category: research
+importance: 2
+category: earlier projects
 related_publications: true
 ---
 
