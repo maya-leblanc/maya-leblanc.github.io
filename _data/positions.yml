@@ -1,21 +1,23 @@
-- title: Chassis & Communications Systems Lead
+- section: university
+  title: Chassis & Communications Systems Lead
   org: McMaster Mars Rover Team
   dates: Sep 2026 – Present
-  people: Mechanical Director and team leads
   desc: >-
     Lead a 7-member subteam designing the rover's rocker-bogie chassis and communications
     hardware (basestation, antenna masts, actuated and body cameras) for URC 2028. Set
     requirements, review all CAD, drawings, BOMs and SOPs, run design reviews, manage a
     ~$1,200 budget, and recruit and train members.
 
-- title: Communications Systems Member
+- section: university
+  title: Communications Systems Member
   org: McMaster Mars Rover Team
   dates: Sep 2025 – Aug 2026
   desc: >-
     The subteam's only member for most of the year. Designed the pan-tilt camera mount and
     dual-GPS antenna mast, both passing design review, and machined parts for the rover arm.
 
-- title: Undergraduate Robotics Researcher
+- section: university
+  title: Undergraduate Robotics Researcher
   org: Robotics and Manufacturing Automation Laboratory, McMaster University
   dates: Aug 2025 – Present
   people: Supervisor — Dr. Gary Bone
@@ -23,11 +25,40 @@
     Sole developer of an autonomous fruit-picking robot: perception, grasp planning and
     robot simulation in ROS 2 and Gazebo, with a physical build to follow. Paper in preparation.
 
-- title: Undergraduate Researcher
-  org: Aletheia and McMaster Lupus Clinic
+- section: university
+  title: Undergraduate Researcher
+  org: Aletheia and McMaster Health Sciences Lupus Clinic
   dates: Aug 2025 – Dec 2026
   people: With Dr. Konstantinos Tselios (McMaster)
   desc: >-
-    Scoped a computational immunogenetics project combining gene-expression analysis and
-    machine learning to find diagnostic biomarkers for lupus, building on my published SLE
-    gene-signature research.
+    Founded a computational immunogenetics initiative combining gene-expression analysis and
+    machine learning to develop diagnostic biomarkers for autoimmune disease, in collaboration
+    with doctors at McMaster, the University of Toronto and McGill.
+
+- section: university
+  title: QSYS Fellow
+  org: Institute for Quantum Computing, University of Waterloo
+  dates: Jul 2025 – Aug 2025
+  desc: >-
+    Fellow in the Quantum School for Young Students (QSYS) program in Waterloo, Ontario (hybrid).
+
+- section: earlier
+  title: Team Member — Design & Build
+  org: FIRST Robotics Team 1360
+  dates: Sep 2024 – Dec 2024
+  desc: >-
+    Designed and built competition robot parts, using 3D printing and the lathe.
+
+- section: earlier
+  title: Space Camp Family Program — Wings Graduate
+  org: U.S. Space & Rocket Center
+  dates: Jul 2019 – Sep 2019
+  desc: >-
+    Completed the Space Camp Family Program and earned Wings in Huntsville, Alabama.
+
+- section: earlier
+  title: Team Member — Design & Build, Project Lead
+  org: FIRST Robotics Canada, Team 3436
+  dates: Sep 2018 – Apr 2019
+  desc: >-
+    Design-and-build member and project lead; produced 3D-printed robot parts.
