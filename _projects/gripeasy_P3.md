@@ -3,7 +3,7 @@ layout: page
 title: Grizzly Paws — GripEase Assistive Glove
 description: A human-centered assistive glove engineered for a client with rheumatoid arthritis — a sub-100-gram, ~$50 grip-assist device with integrated wrist support, developed as team lead through iterative, client-validated prototyping. McMaster ENGINEER 1P13, 2026.
 img: assets/img/projects/grizzly.png
-importance: 1
+importance: 2
 category: engineering
 related_publications: false
 ---
