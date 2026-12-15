@@ -18,7 +18,7 @@ latest_posts:
   enabled: false
 ---
 
-I'm a Materials Engineering student at McMaster University building robot hardware for mobile and field robotics. In Dr. Gary Bone's Robotics & Manufacturing Automation Lab, I'm developing a mobile manipulator (base, arm and gripper) and a grasp-planning method for robotic fruit harvesting, tested in a ROS 2/Gazebo pipeline. On the McMaster Mars Rover Team, I lead the chassis and communications subteams, from design and FEA to build and field deployment.
+I'm an undergraduate robotics researcher with Dr. Gary Bone in McMaster's Robotics and Manufacturing Automation Lab, where I'm the sole developer of an autonomous fruit-picking robot: a rover carrying an arm, depth camera and gripper, built and tested in ROS 2 and Gazebo before a physical build. I also lead the chassis and communications subteam on McMaster's Mars Rover Team, where I direct a 7-member team designing the rover's chassis, antennas, basestation and camera systems for URC 2028.
 
 I'm driven by the challenge of building systems that observe, support, and endure - the sensing, structural, and platform side of engineering, meant to protect and enable rather than to cause harm. If you're interested in collaborating or connecting, please feel free to reach out!
 
